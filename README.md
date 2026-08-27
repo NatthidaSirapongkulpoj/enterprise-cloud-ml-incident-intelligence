@@ -6,7 +6,7 @@
 ![API](https://img.shields.io/badge/API-FastAPI-009688)
 ![Tests](https://img.shields.io/badge/tests-15%20passed-success)
 
-End-to-end ML engineering project demonstrating cloud incident classification, temporal feature engineering, distribution-shift evaluation, reproducible training, FastAPI inference, automated testing, and CI/CD.
+**Recruiter Summary:** End-to-end ML engineering project demonstrating cloud incident classification, temporal feature engineering, distribution-shift evaluation, reproducible training, FastAPI inference, automated testing, and CI/CD.
 
 ### Benchmark Highlight
 
