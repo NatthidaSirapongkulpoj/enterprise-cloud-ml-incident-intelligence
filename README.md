@@ -1,5 +1,7 @@
 # Enterprise Cloud ML Incident Intelligence
 
+[![CI](https://github.com/NatthidaSirapongkulpoj/enterprise-cloud-ml-incident-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/NatthidaSirapongkulpoj/enterprise-cloud-ml-incident-intelligence/actions/workflows/ci.yml)
+
 Enterprise-grade machine learning platform for cloud incident root-cause intelligence, temporal feature engineering, operational distribution-shift evaluation, and API-driven inference.
 
 Designed as an end-to-end ML engineering system rather than a notebook-based experiment, the project demonstrates the complete lifecycle from synthetic telemetry generation and feature engineering to model benchmarking, reproducible training, artifact management, inference serving, automated testing, and CI/CD.
