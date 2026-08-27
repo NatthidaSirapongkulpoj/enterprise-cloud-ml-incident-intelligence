@@ -1,10 +1,29 @@
 # Enterprise Cloud ML Incident Intelligence
 
 [![CI](https://github.com/NatthidaSirapongkulpoj/enterprise-cloud-ml-incident-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/NatthidaSirapongkulpoj/enterprise-cloud-ml-incident-intelligence/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.13-blue)
+![ML](https://img.shields.io/badge/ML-scikit--learn-orange)
+![API](https://img.shields.io/badge/API-FastAPI-009688)
+![Tests](https://img.shields.io/badge/tests-15%20passed-success)
 
-Enterprise-grade machine learning platform for cloud incident root-cause intelligence, temporal feature engineering, operational distribution-shift evaluation, and API-driven inference.
+Enterprise-grade machine learning platform for cloud incident root-cause intelligence, temporal feature engineering, controlled distribution-shift evaluation, and API-driven inference.
 
-Designed as an end-to-end ML engineering system rather than a notebook-based experiment, the project demonstrates the complete lifecycle from synthetic telemetry generation and feature engineering to model benchmarking, reproducible training, artifact management, inference serving, automated testing, and CI/CD.
+## Executive Summary
+
+This repository demonstrates an end-to-end ML engineering system for classifying cloud incident root causes from multivariate service telemetry.
+
+**Key engineering outcomes:**
+
+- 6-class cloud incident root-cause classification
+- 240 engineered temporal features per incident
+- Controlled train-to-evaluation distribution shift
+- **0.867 evaluation Macro F1** with the selected production baseline
+- Deterministic model artifact generation with SHA-256 provenance
+- FastAPI inference service with Pydantic validation
+- 15 automated unit and integration tests
+- Ruff static analysis with clean quality gate
+- GitHub Actions CI verified green on `main`
+- Modular data, training, inference, API, and evaluation architecture
 
 ---
 
