@@ -6,6 +6,20 @@
 ![API](https://img.shields.io/badge/API-FastAPI-009688)
 ![Tests](https://img.shields.io/badge/tests-15%20passed-success)
 
+> **Recruiter Summary:** End-to-end ML engineering project demonstrating cloud incident classification, temporal feature engineering, distribution-shift evaluation, reproducible training, FastAPI inference, automated testing, and CI/CD.
+
+### Benchmark Highlight
+
+| Metric | Result |
+|---|---:|
+| Root-cause classes | 6 |
+| Engineered features | 240 |
+| Evaluation Macro F1 | **0.867** |
+| Evaluation Accuracy | **0.867** |
+| Shift Macro F1 delta | **-0.133** |
+| Automated tests | **15 passing** |
+| CI status | **Green** |
+
 Enterprise-grade machine learning platform for cloud incident root-cause intelligence, temporal feature engineering, controlled distribution-shift evaluation, and API-driven inference.
 
 ## Executive Summary
